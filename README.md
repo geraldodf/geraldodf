@@ -32,10 +32,5 @@ Atuo como desenvolvedor fullstack desde 2021, com foco em Java, Spring Boot e fr
 
 <div align="center">
   <a href="#">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=geraldodf&show_icons=true&include_all_commits=true&count_private=true&theme=gotham"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=geraldodf&layout=compact&langs_count=7&theme=gotham"/>
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=geraldodf&theme=gotham&hide_border=false"/>
-
-  [![geraldodf grafico de atividade](https://github-readme-activity-graph.vercel.app/graph?username=geraldodf&bg_color=0C1014&color=2AA889&line=2AA889&point=122F2B&area=true&hide_border=false)](https://github.com/geraldodf)
- 
 </div>
