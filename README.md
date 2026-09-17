@@ -9,7 +9,7 @@
 
 </div>
 
-Atuo como desenvolvedor fullstack desde 2021, com foco em Java, Spring Boot e frameworks frontend como Angular e React.
+Atuo como desenvolvedor fullstack desde 2022, com foco em Java, Spring Boot e frameworks frontend como Angular e React. Não tenho feito muitos códigos públicos atualmente, mas pode ver mais detalhes sobre mim em meu portfólio daroz.dev. Tenho criado alguns saas e alguns apps para uso próprio :).
 <br>
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
