@@ -9,7 +9,7 @@
 
 </div>
 
-Atuo como desenvolvedor fullstack desde 2022, com foco em Java, Spring Boot e frameworks frontend como Angular e React. Não tenho feito muitos códigos públicos atualmente, mas pode ver mais detalhes sobre mim em meu portfólio [daroz.dev](https://daroz.dev/). Tenho criado alguns saas e alguns apps para uso próprio :).
+Desenvolvedor full stack desde 2022, hoje na GBT Solutions, com Java, Kotlin, Spring Boot, Angular e PostgreSQL. Fora do trabalho, construo e mantenho os meus próprios produtos em produção, do backend à infraestrutura. O código aberto que melhor mostra como trabalho é o [Mind Log](https://github.com/geraldodf/mind-log). Mais sobre mim no portfólio [daroz.dev](https://daroz.dev/).
 <br>
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
